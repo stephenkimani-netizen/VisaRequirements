@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 font-sans;
+}
+
+/* Glassmorphic effect */
+.glass {
+  @apply backdrop-blur-lg bg-slate-900/40 border border-slate-700/50 rounded-xl;
+}
+
+.glass-hover {
+  @apply glass transition-all duration-300 hover:bg-slate-900/60 hover:border-indigo-500/50;
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  @apply transition-all duration-300 ease-in-out;
+}
+
+/* Status badges */
+.badge-required {
+  @apply bg-red-900/30 text-red-200 border border-red-700/50;
+}
+
+.badge-voa {
+  @apply bg-amber-900/30 text-amber-200 border border-amber-700/50;
+}
+
+.badge-exempt {
+  @apply bg-emerald-900/30 text-emerald-200 border border-emerald-700/50;
+}
+
+/* Gradient backgrounds */
+.gradient-indigo {
+  @apply bg-gradient-to-r from-indigo-600 to-indigo-400;
+}
+
+.gradient-slate {
+  @apply bg-gradient-to-r from-slate-800 to-slate-600;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-indigo-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-indigo-500;
+}
